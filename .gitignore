@@ -1,0 +1,14 @@
+# Pasta de configuração do IntelliJ
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Pasta de compilação (lixo)
+out/
+bin/
+
+# Arquivos do Eclipse (para manter o repo limpo)
+.settings/
+.project
+.classpath
